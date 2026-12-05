@@ -7,7 +7,10 @@
 }
 :root { --hatch: repeating-linear-gradient(135deg,#171717 0 14px,#1d1d1d 14px 28px); }
 html { scroll-behavior: smooth; }
-body { background: #080808; color: #fff; font-family: var(--font-sans); }
+body { background: #080808; color: #fff; font-family: var(--font-sans); font-size: 1rem; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.035em; }
+h1, h2 { line-height: 1.04; }
+h3 { line-height: 1.2; }
 :focus-visible { outline: 2px solid #F5B400; outline-offset: 3px; }
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1); }
 .reveal.is-in { opacity: 1; transform: none; }

@@ -23,7 +23,7 @@ export function Header() {
           {nav.map((n) => (
             <a key={n.href} href={n.href} className="text-sm text-steel transition-colors hover:text-amber">{n.label}</a>
           ))}
-          <a href={waLink()} className="cut bg-amber px-5 py-2.5 text-sm font-bold text-ink transition-transform hover:-translate-y-0.5">Orçamento</a>
+          <a href={waLink()} className="cut bg-amber px-5 py-2.5 text-sm font-semibold text-ink transition-transform hover:-translate-y-0.5">Orçamento</a>
         </nav>
         <button className="p-2 lg:hidden" onClick={() => setOpen(!open)} aria-expanded={open} aria-label={open ? "Fechar menu" : "Abrir menu"}>
           {open ? <X size={28} /> : <Menu size={28} />}
@@ -32,9 +32,9 @@ export function Header() {
       {open && (
         <nav className="flex flex-col px-5 pb-6 lg:hidden" aria-label="Mobile">
           {nav.map((n) => (
-            <a key={n.href} href={n.href} onClick={() => setOpen(false)} className="border-b border-white/10 py-4 font-display text-xl">{n.label}</a>
+            <a key={n.href} href={n.href} onClick={() => setOpen(false)} className="border-b border-white/10 py-4 text-lg font-medium">{n.label}</a>
           ))}
-          <a href={waLink()} className="cut mt-5 bg-amber py-4 text-center font-bold text-ink">Solicitar orçamento</a>
+          <a href={waLink()} className="cut mt-5 bg-amber py-4 text-center font-semibold text-ink">Solicitar orçamento</a>
         </nav>
       )}
     </header>
