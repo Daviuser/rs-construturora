@@ -11,9 +11,9 @@ export function Footer() {
         </div>
         <nav aria-label="Rodapé"><h3 className="mb-3 font-display font-bold">Navegação</h3>{nav.map((n) => <a key={n.href} href={n.href} className="block py-1 text-sm text-steel hover:text-amber">{n.label}</a>)}</nav>
         <div><h3 className="mb-3 font-display font-bold">Serviços</h3>{services.map((s) => <p key={s.title} className="py-1 text-sm text-steel">{s.title}</p>)}</div>
-        <div className="text-sm text-steel"><h3 className="mb-3 font-display font-bold text-white">Contato</h3><p>{company.phone}</p><p>{company.phone2}</p><p className="mt-2">{company.address}</p></div>
+        <div className="text-sm text-steel"><h3 className="mb-3 font-display font-bold text-ink">Contato</h3><p>{company.phone}</p><p>{company.phone2}</p><p className="mt-2">{company.address}</p></div>
       </div>
-      <div className="border-t border-white/10 px-5 py-5 text-center text-xs text-steel">
+      <div className="border-t border-ink/10 px-5 py-5 text-center text-xs text-steel">
         © {new Date().getFullYear()} RSILVA Construtora · CNPJ {company.cnpj}
       </div>
     </footer>

@@ -16,7 +16,7 @@ export function About() {
       <Reveal delay={150}>
         <ul className="border-t border-amber">
           {points.map((p) => (
-            <li key={p} className="flex items-center justify-between border-b border-white/10 py-5 font-display text-[clamp(1rem,1.6vw,1.25rem)] font-medium leading-snug">
+            <li key={p} className="flex items-center justify-between border-b border-ink/10 py-5 font-display text-[clamp(1rem,1.6vw,1.25rem)] font-medium leading-snug">
               {p}<span aria-hidden className="h-2 w-2 bg-amber" />
             </li>
           ))}

@@ -28,11 +28,10 @@ export const nav = [
   { label: "Contato", href: "#contato" },
 ];
 
-// Imagens: substituir por fotos reais em /public/images/services/
 export const services = [
-  { title: "Perfuração de Brocas", img: "/images/services/brocas.jpg", text: "Perfuração especializada para execução de brocas utilizadas em fundações e estruturas de diferentes portes." },
-  { title: "Estacas Escavadas", img: "/images/services/estacas.jpg", text: "Execução de estacas escavadas para fundações profundas, atendendo às necessidades de diferentes projetos estruturais." },
-  { title: "Tubulões", img: "/images/services/tubuloes.jpg", text: "Execução de tubulões para soluções de fundação, conforme as especificações técnicas de cada obra." },
-  { title: "Perfuração de Bases e Sondagens", img: "/images/services/sondagens.jpg", text: "Serviços especializados de perfuração para bases e sondagens, contribuindo para a preparação e execução de projetos." },
-  { title: "Locação de Equipamentos", img: "/images/services/locacao.jpg", text: "Perfuratriz de solo, perfuratriz escavada, mini escavadeira e mini carregadeira." },
+  { title: "Perfuração de Brocas", text: "Perfuração especializada para execução de brocas utilizadas em fundações e estruturas de diferentes portes." },
+  { title: "Estacas Escavadas", text: "Execução de estacas escavadas para fundações profundas, atendendo às necessidades de diferentes projetos estruturais." },
+  { title: "Tubulões", text: "Execução de tubulões para soluções de fundação, conforme as especificações técnicas de cada obra." },
+  { title: "Perfuração de Bases e Sondagens", text: "Serviços especializados de perfuração para bases e sondagens, contribuindo para a preparação e execução de projetos." },
+  { title: "Locação de Equipamentos", text: "Perfuratriz de solo, perfuratriz escavada, mini escavadeira e mini carregadeira." },
 ];

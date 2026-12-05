@@ -12,7 +12,7 @@ export function Header() {
     return () => window.removeEventListener("scroll", on);
   }, []);
   return (
-    <header className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${solid || open ? "bg-ink/90 backdrop-blur-sm border-b border-white/10" : "bg-transparent"}`}>
+    <header className={`fixed inset-x-0 top-0 z-50 border-b border-ink/10 transition-colors duration-300 ${solid || open ? "bg-white/95 shadow-sm backdrop-blur-sm" : "bg-white/85 backdrop-blur-sm"}`}>
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 md:h-20">
         <a href="#inicio" className="flex items-center gap-3" aria-label="RSILVA Construtora – início">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -32,7 +32,7 @@ export function Header() {
       {open && (
         <nav className="flex flex-col px-5 pb-6 lg:hidden" aria-label="Mobile">
           {nav.map((n) => (
-            <a key={n.href} href={n.href} onClick={() => setOpen(false)} className="border-b border-white/10 py-4 text-lg font-medium">{n.label}</a>
+            <a key={n.href} href={n.href} onClick={() => setOpen(false)} className="border-b border-ink/10 py-4 text-lg font-medium">{n.label}</a>
           ))}
           <a href={waLink()} className="cut mt-5 bg-amber py-4 text-center font-semibold text-ink">Solicitar orçamento</a>
         </nav>
