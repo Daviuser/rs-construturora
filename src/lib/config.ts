@@ -3,7 +3,7 @@ export const company = {
   cnpj: "44.611.591/0001-09",
   phone: "(34) 99240-0803",
   phone2: "(34) 99194-3933",
-  whatsapp: "5534992400803",
+  whatsapp: "5534991943933",
   address: "Rua Padre Landell de Moura, 330 – Jardim Europa, Uberlândia – MG, CEP 38414-687",
   instagram: "https://instagram.com/rsilva.construtora",
   facebook: "https://facebook.com/search/top?q=Rsilva%20Construtora", // TODO: trocar pela URL real da página

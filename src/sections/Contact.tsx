@@ -13,7 +13,8 @@ export function Contact() {
           <a href={waLink()} className="mt-9 inline-block bg-ink px-8 py-4 text-sm font-semibold tracking-wide text-white transition-transform hover:-translate-y-0.5">SOLICITAR UM ORÇAMENTO</a>
         </div>
       </section>
-      <section id="contato" className="mx-auto grid max-w-7xl gap-10 px-5 py-24 lg:grid-cols-2">
+      <section id="contato" className="bg-[#F1F2F3]">
+        <div className="mx-auto grid max-w-7xl gap-10 px-5 py-24 lg:grid-cols-2">
         <div>
           <h2 className="font-display text-[clamp(1.875rem,4vw,3rem)] font-bold">CONTATO</h2>
           <dl className="mt-8 space-y-5">
@@ -29,7 +30,8 @@ export function Contact() {
             <a className={btn} href={mapsLink}><MapPin size={18} />Google Maps</a>
           </div>
         </div>
-        <iframe title="Localização da RSILVA Construtora" src={mapsEmbed} loading="lazy" className="h-80 w-full border-0 grayscale lg:h-full" />
+        <iframe title="Localização da RSILVA Construtora" src={mapsEmbed} loading="lazy" className="h-80 w-full border-0 lg:h-full" />
+        </div>
       </section>
     </>
   );

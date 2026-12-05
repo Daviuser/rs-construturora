@@ -1,11 +1,11 @@
 @import "tailwindcss";
 @theme {
-  --color-ink: #24292E; --color-graphite: #F3F5F6; --color-amber: #F5B400;
-  --color-gold: #D69B19; --color-steel: #626B73;
+  --color-ink: #20252B; --color-graphite: #15191E; --color-amber: #E5AD32;
+  --color-gold: #E5AD32; --color-steel: #626B73; --color-steel-light: #D9DDE1;
   --font-display: var(--font-space), system-ui, sans-serif;
   --font-sans: var(--font-inter), system-ui, sans-serif;
 }
-:root { --technical-grid: linear-gradient(to right,rgba(36,41,46,.055) 1px,transparent 1px),linear-gradient(to bottom,rgba(36,41,46,.055) 1px,transparent 1px); }
+:root { --technical-grid: linear-gradient(to right,rgba(217,221,225,.08) 1px,transparent 1px),linear-gradient(to bottom,rgba(217,221,225,.08) 1px,transparent 1px); }
 html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; }
 body { background: #fff; color: #24292E; font-family: var(--font-sans); font-size: 1rem; line-height: 1.65; -webkit-font-smoothing: antialiased; }
 h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.035em; }
@@ -20,8 +20,9 @@ h3 { line-height: 1.2; }
 .cursor::after { content: ""; display: inline-block; width: 3px; height: .9em; margin-left: 4px; background: #F5B400; vertical-align: -.08em; animation: blink 1s steps(1) infinite; }
 .cut { clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%); }
 .technical-grid { background-image: var(--technical-grid); background-size: 32px 32px; }
+.technical-grid-light { background-image: linear-gradient(to right,rgba(32,37,43,.06) 1px,transparent 1px),linear-gradient(to bottom,rgba(32,37,43,.06) 1px,transparent 1px); background-size: 32px 32px; }
 .service-card { transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
-.service-card:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(36,41,46,.09); }
+.service-card:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(21,25,30,.2); }
 @keyframes up { to { transform: none; } }
 @keyframes grow { to { transform: scaleX(1); } }
 @keyframes blink { 50% { opacity: 0; } }
