@@ -23,7 +23,7 @@ const jsonLd = {
   "@type": "GeneralContractor",
   name: company.name,
   legalName: "R M Serviços e Construção LTDA",
-  telephone: "+55 34 99240-0803",
+  telephone: "+55 34 99194-3933",
   url: company.site,
   address: { "@type": "PostalAddress", streetAddress: "Rua Padre Landell de Moura, 330 – Jardim Europa", addressLocality: "Uberlândia", addressRegion: "MG", postalCode: "38414-687", addressCountry: "BR" },
   openingHours: "Mo-Su 00:00-23:59",

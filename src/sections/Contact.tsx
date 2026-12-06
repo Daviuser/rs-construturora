@@ -18,8 +18,7 @@ export function Contact() {
         <div>
           <h2 className="font-display text-[clamp(1.875rem,4vw,3rem)] font-bold">CONTATO</h2>
           <dl className="mt-8 space-y-5">
-            <div><dt className="text-sm text-steel">WhatsApp principal</dt><dd className="text-xl font-medium">{company.phone}</dd></div>
-            <div><dt className="text-sm text-steel">WhatsApp secundário</dt><dd className="text-xl font-medium">{company.phone2}</dd></div>
+            <div><dt className="text-sm text-steel">WhatsApp</dt><dd className="text-xl font-medium">{company.phone}</dd></div>
             <div><dt className="text-sm text-steel">Endereço operacional</dt><dd>{company.address}</dd></div>
             <div><dt className="text-sm text-steel">Horário</dt><dd>Atendimento 24 horas, de segunda a domingo</dd></div>
           </dl>
